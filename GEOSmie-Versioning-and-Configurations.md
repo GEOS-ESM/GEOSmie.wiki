@@ -4,5 +4,5 @@ The GEOSmie package comes with various setup scripts for running certain configu
 
 | Optics Table Version | GEOSmie Version | Date | Description |
 | :------------------- | :-------------- | :--- | :---------- |
-| v2.1.1               | develop         | 2026-10-02 | Baseline GOCART optics for BC, BR, NI, OC, SU, SS, experiment DU |
-| v2.2.1               | develop         | 2026-10-02 | Baseline GOCART optics for BC, DU, NI, OC, SU, SS, experiment BR |
+| v2.1.1               | develop         | 2026-10-02 | Baseline GOCART optics for BC, BR, NI, OC, SU, SS, experimental DU |
+| v2.2.1               | develop         | 2026-10-02 | Baseline GOCART optics for BC, DU, NI, OC, SU, SS, experimental BR |
